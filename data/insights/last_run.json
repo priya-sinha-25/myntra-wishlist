@@ -1,9 +1,9 @@
 {
-  "ran_at": "2026-11-28T13:34:26.618876+00:00",
+  "ran_at": "2026-11-29T13:50:42.447024+00:00",
   "mode": "daily_sync",
   "seeds_added": 0,
   "scraped": 100,
-  "corpus_total": 10117,
-  "tagged_total": 10117,
+  "corpus_total": 10217,
+  "tagged_total": 10217,
   "classify_limit": null
 }
