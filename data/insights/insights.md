@@ -1,19 +1,19 @@
 # Myntra Discovery Insights
 
-Generated: 2026-12-06T13:58:22.516364+00:00
+Generated: 2026-12-07T16:06:07.494659+00:00
 
 ## Summary
-- Total items: **10816**
+- Total items: **10916**
 - Wishlist-related: **120** (1.1%)
 - Silent signals: **55**
-- External validation mentions: **95**
-- Addressable without discount: **9609** (88.8%)
+- External validation mentions: **96**
+- Addressable without discount: **9701** (88.9%)
 
 ## Blocker ranking (full corpus)
-- Delivery & returns: 2329
-- App UX issues: 440
-- Quality doubt: 320
-- Price / sale timing: 246
+- Delivery & returns: 2347
+- App UX issues: 446
+- Quality doubt: 323
+- Price / sale timing: 247
 - Size & fit uncertainty: 119
 - Decision overload: 24
 - Out of stock: 19
@@ -34,11 +34,11 @@ Generated: 2026-12-06T13:58:22.516364+00:00
 
 ## Segment distribution (inferred)
 
-- Deal hunters: 3602
-- Passive savers: 3517
-- Heavy wishlisters: 2087
-- Fit-anxious shoppers: 619
-- Occasion shoppers: 453
+- Deal hunters: 3636
+- Passive savers: 3555
+- Heavy wishlisters: 2104
+- Fit-anxious shoppers: 624
+- Occasion shoppers: 456
 - Post-purchase friction: 132
 - App experience issues: 14
 
@@ -55,4 +55,4 @@ Generated: 2026-12-06T13:58:22.516364+00:00
 
 ## Killer insight
 
-Across **10816** classified reviews, only **1.1%** (120) explicitly mention wishlist behaviour — yet **55** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2329 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **95** reviews reference external validation before buying saved items.
+Across **10916** classified reviews, only **1.1%** (120) explicitly mention wishlist behaviour — yet **55** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2347 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **96** reviews reference external validation before buying saved items.
