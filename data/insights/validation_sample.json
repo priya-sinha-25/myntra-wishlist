@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T15:56:57.944773+00:00",
+  "generated_at": "2026-12-09T18:22:09.964787+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
@@ -153,6 +153,26 @@
         "signal_type": "real",
         "theme_label": "return_failed",
         "segment_signal": "heavy_wishlister"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
+      "uid": "fc9356fd5ffeb507",
+      "source": "play_store",
+      "text": "ఈ మింత్రా యాప్ లో మనం సెలెక్ట్ చేసుకునే ఐటెం ఒకటి డెలివరీ వచ్చేవి ఇంకొకటి ఒక ఐటమ్ ఆర్డర్ పెట్టం అనుకోండి కలర్ తేడా వస్తుంది యాప్ లో చూపించేవి ఒకటి డెలివరీ చేసేది ఇంకొకటి",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "quality_doubt",
+        "signal_type": "real",
+        "theme_label": "color_mismatch",
+        "segment_signal": "fit_anxious"
       },
       "human_labels": {
         "wishlist_related": null,
@@ -773,26 +793,6 @@
         "signal_type": "real",
         "theme_label": "general_satisfaction",
         "segment_signal": "passive_saver"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "e147e7557583e04a",
-      "source": "play_store",
-      "text": "Myntra की डिलीवरी सर्विस एकदम बकवास है। ये लोग कभी भी समय पर ऑर्डर डिलीवर नहीं करते। जो तारीख दी जाती है, हमेशा उसके बाद ही सामान आता है। हद तो तब हो जाती है जब इनके डिलीवरी बॉय बिना एड्रेस पर आए और बिना कोई कॉल किए अपने मन से ऐप पर 'Customer Not Available' मार्क कर देते हैं। घर पर पूरे दिन इंतजार करने के बाद ऐसा फर्जी अपडेट देखकर दिमाग खराब हो जाता है। कस्टमर को बेवकूफ समझना बंद करो! इस घटिया सर्विस के बाद मैं कभी Myntra से कुछ ऑर्डर नहीं करूँगा। चोर कंपनी और कामचोर डिलीवरी स्टाफ!",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "delivery_returns",
-        "signal_type": "real",
-        "theme_label": "delivery_service_issues",
-        "segment_signal": "heavy_wishlister"
       },
       "human_labels": {
         "wishlist_related": null,
