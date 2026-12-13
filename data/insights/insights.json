@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-12T20:07:01.941113+00:00",
+  "generated_at": "2026-12-13T19:32:15.463646+00:00",
   "summary": {
-    "total_items": 11415,
+    "total_items": 11515,
     "wishlist_related_count": 121,
     "wishlist_related_pct": 1.1,
-    "real_signal_count": 8046,
+    "real_signal_count": 8122,
     "silent_signal_count": 56,
-    "noise_count": 3313,
-    "addressable_without_discount_count": 10158,
+    "noise_count": 3337,
+    "addressable_without_discount_count": 10246,
     "addressable_without_discount_pct": 89.0,
     "external_validation_count": 99
   },
@@ -17,31 +17,31 @@
     "social": 17,
     "app_store": 5,
     "quora": 2,
-    "play_store": 11323,
+    "play_store": 11423,
     "blog": 5,
     "ux_research": 11
   },
   "signal_breakdown": {
     "silent": 56,
-    "real": 8046,
-    "noise": 3313
+    "real": 8122,
+    "noise": 3337
   },
   "blocker_ranking": [
     [
       "delivery_returns",
-      2475
+      2506
     ],
     [
       "app_ux",
-      465
+      470
     ],
     [
       "quality_doubt",
-      332
+      336
     ],
     [
       "price_wait",
-      256
+      261
     ],
     [
       "size_fit",
@@ -105,27 +105,27 @@
   "segment_distribution": [
     [
       "deal_hunter",
-      3842,
+      3888,
       "Deal hunters"
     ],
     [
       "passive_saver",
-      3708,
+      3726,
       "Passive savers"
     ],
     [
       "heavy_wishlister",
-      2190,
+      2217,
       "Heavy wishlisters"
     ],
     [
       "fit_anxious",
-      654,
+      662,
       "Fit-anxious shoppers"
     ],
     [
       "occasion_shopper",
-      472,
+      473,
       "Occasion shoppers"
     ],
     [
@@ -169,23 +169,23 @@
   "funnel_step_distribution": [
     [
       "none",
-      7705
+      7756
     ],
     [
       "purchase",
-      3370
+      3413
     ],
     [
       "pdp",
-      132
+      135
     ],
     [
       "cart",
-      80
+      81
     ],
     [
       "uncertainty",
-      78
+      79
     ],
     [
       "revisit",
@@ -193,7 +193,7 @@
     ],
     [
       "add",
-      22
+      23
     ]
   ],
   "segment_x_blocker": {
@@ -294,10 +294,10 @@
       "quote": "Duplicate listings for same kurta set confuse me when comparing wishlisted items on Myntra."
     }
   ],
-  "killer_insight_hypothesis": "Across **11415** classified reviews, only **1.1%** (121) explicitly mention wishlist behaviour — yet **56** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2475 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **99** reviews reference external validation before buying saved items.",
+  "killer_insight_hypothesis": "Across **11515** classified reviews, only **1.1%** (121) explicitly mention wishlist behaviour — yet **56** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2506 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **99** reviews reference external validation before buying saved items.",
   "key_findings": [
     "Only 1.1% of reviews explicitly mention wishlist — decision failure is mostly silent.",
-    "Top loud blocker: Delivery & returns (2475 mentions)",
+    "Top loud blocker: Delivery & returns (2506 mentions)",
     "Silent signals detected: 56 reviews imply decision gaps without asking for help.",
     "External validation (YouTube/friends/Instagram): 99 mentions.",
     "Among wishlist-tagged reviews, top blocker is Size & fit uncertainty (28 mentions)."

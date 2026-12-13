@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:07:02.162596+00:00",
+  "generated_at": "2026-12-13T19:32:15.676814+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
@@ -484,6 +484,26 @@
       }
     },
     {
+      "uid": "0d029ffa3cc00067",
+      "source": "play_store",
+      "text": "This is a truly terrible platform. They cause significant delays in item delivery; their service is just like SpiceJet—useless.",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "delivery_returns",
+        "signal_type": "real",
+        "theme_label": "delivery_delay",
+        "segment_signal": "deal_hunter"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
       "uid": "5ccb052baae6b5b2",
       "source": "play_store",
       "text": "Sir ji app service delivery our sab kuch mast hai bus electrical product ka price halkaa. se Kam Karo...thank you❤️❤️❤️",
@@ -644,6 +664,26 @@
       }
     },
     {
+      "uid": "f55ac403415cef22",
+      "source": "play_store",
+      "text": "good app acchi chijen kam budget mein mil jaati Hain isliye aap Myntra visit Karen",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "none",
+        "signal_type": "real",
+        "theme_label": "budget_friendly",
+        "segment_signal": "deal_hunter"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
       "uid": "6a6227f60d898e4f",
       "source": "play_store",
       "text": "App has been very smooth and user friendly.",
@@ -753,46 +793,6 @@
         "signal_type": "real",
         "theme_label": "high_discount",
         "segment_signal": "deal_hunter"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "eddd42e8bfb8ed0e",
-      "source": "play_store",
-      "text": "good quality product and price is also affordable",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "none",
-        "signal_type": "real",
-        "theme_label": "quality_and_price",
-        "segment_signal": "deal_hunter"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "feffd962a0d4ec00",
-      "source": "play_store",
-      "text": "real i am happy to Shop here. whatever i need I use to Shop in this platform only. i Just love it",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "none",
-        "signal_type": "real",
-        "theme_label": "general_satisfaction",
-        "segment_signal": "passive_saver"
       },
       "human_labels": {
         "wishlist_related": null,
