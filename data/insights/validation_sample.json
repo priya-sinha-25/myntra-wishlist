@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T00:48:19.846778+00:00",
+  "generated_at": "2026-12-16T15:45:53.107507+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
@@ -464,6 +464,26 @@
       }
     },
     {
+      "uid": "730b23fd38696e07",
+      "source": "play_store",
+      "text": "nice offer and fast delivery and affordable price..... thanks for Myntra 👍👍👍",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "none",
+        "signal_type": "real",
+        "theme_label": "price_affordability",
+        "segment_signal": "deal_hunter"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
       "uid": "f097cef228f79006",
       "source": "play_store",
       "text": "the best shopping and earning app",
@@ -772,26 +792,6 @@
         "blocker_type": "none",
         "signal_type": "noise",
         "theme_label": "app_variety_choices",
-        "segment_signal": "deal_hunter"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "a81f1289648af775",
-      "source": "play_store",
-      "text": "discount bahut deta hai bhai ksm se",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "none",
-        "signal_type": "real",
-        "theme_label": "high_discount",
         "segment_signal": "deal_hunter"
       },
       "human_labels": {
