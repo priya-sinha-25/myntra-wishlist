@@ -1,20 +1,20 @@
 # Myntra Discovery Insights
 
-Generated: 2026-12-17T11:21:38.361246+00:00
+Generated: 2026-12-18T10:54:20.119300+00:00
 
 ## Summary
-- Total items: **11913**
-- Wishlist-related: **122** (1.0%)
-- Silent signals: **63**
+- Total items: **12013**
+- Wishlist-related: **123** (1.0%)
+- Silent signals: **64**
 - External validation mentions: **100**
-- Addressable without discount: **10598** (89.0%)
+- Addressable without discount: **10684** (88.9%)
 
 ## Blocker ranking (full corpus)
-- Delivery & returns: 2607
-- App UX issues: 495
-- Quality doubt: 346
-- Price / sale timing: 266
-- Size & fit uncertainty: 127
+- Delivery & returns: 2634
+- App UX issues: 500
+- Quality doubt: 350
+- Price / sale timing: 270
+- Size & fit uncertainty: 128
 - Decision overload: 26
 - Out of stock: 21
 - Occasion mismatch: 4
@@ -34,11 +34,11 @@ Generated: 2026-12-17T11:21:38.361246+00:00
 
 ## Segment distribution (inferred)
 
-- Deal hunters: 4047
-- Passive savers: 3844
-- Heavy wishlisters: 2303
-- Fit-anxious shoppers: 679
-- Occasion shoppers: 486
+- Deal hunters: 4090
+- Passive savers: 3873
+- Heavy wishlisters: 2320
+- Fit-anxious shoppers: 686
+- Occasion shoppers: 488
 - Post-purchase friction: 132
 - App experience issues: 14
 
@@ -55,4 +55,4 @@ Generated: 2026-12-17T11:21:38.361246+00:00
 
 ## Killer insight
 
-Across **11913** classified reviews, only **1.0%** (122) explicitly mention wishlist behaviour — yet **63** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2607 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **100** reviews reference external validation before buying saved items.
+Across **12013** classified reviews, only **1.0%** (123) explicitly mention wishlist behaviour — yet **64** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2634 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **100** reviews reference external validation before buying saved items.

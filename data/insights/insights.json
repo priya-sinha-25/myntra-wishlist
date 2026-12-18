@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-17T11:21:38.361246+00:00",
+  "generated_at": "2026-12-18T10:54:20.119300+00:00",
   "summary": {
-    "total_items": 11913,
-    "wishlist_related_count": 122,
+    "total_items": 12013,
+    "wishlist_related_count": 123,
     "wishlist_related_pct": 1.0,
-    "real_signal_count": 8395,
-    "silent_signal_count": 63,
-    "noise_count": 3455,
-    "addressable_without_discount_count": 10598,
-    "addressable_without_discount_pct": 89.0,
+    "real_signal_count": 8474,
+    "silent_signal_count": 64,
+    "noise_count": 3475,
+    "addressable_without_discount_count": 10684,
+    "addressable_without_discount_pct": 88.9,
     "external_validation_count": 100
   },
   "source_breakdown": {
@@ -17,35 +17,35 @@
     "social": 17,
     "app_store": 5,
     "quora": 2,
-    "play_store": 11821,
+    "play_store": 11921,
     "blog": 5,
     "ux_research": 11
   },
   "signal_breakdown": {
-    "silent": 63,
-    "real": 8395,
-    "noise": 3455
+    "silent": 64,
+    "real": 8474,
+    "noise": 3475
   },
   "blocker_ranking": [
     [
       "delivery_returns",
-      2607
+      2634
     ],
     [
       "app_ux",
-      495
+      500
     ],
     [
       "quality_doubt",
-      346
+      350
     ],
     [
       "price_wait",
-      266
+      270
     ],
     [
       "size_fit",
-      127
+      128
     ],
     [
       "decision_overload",
@@ -105,27 +105,27 @@
   "segment_distribution": [
     [
       "deal_hunter",
-      4047,
+      4090,
       "Deal hunters"
     ],
     [
       "passive_saver",
-      3844,
+      3873,
       "Passive savers"
     ],
     [
       "heavy_wishlister",
-      2303,
+      2320,
       "Heavy wishlisters"
     ],
     [
       "fit_anxious",
-      679,
+      686,
       "Fit-anxious shoppers"
     ],
     [
       "occasion_shopper",
-      486,
+      488,
       "Occasion shoppers"
     ],
     [
@@ -142,7 +142,7 @@
   "wishlist_segment_distribution": [
     [
       "heavy_wishlister",
-      40,
+      41,
       "Heavy wishlisters"
     ],
     [
@@ -169,11 +169,11 @@
   "funnel_step_distribution": [
     [
       "none",
-      8011
+      8072
     ],
     [
       "purchase",
-      3545
+      3581
     ],
     [
       "pdp",
@@ -181,11 +181,11 @@
     ],
     [
       "cart",
-      85
+      86
     ],
     [
       "uncertainty",
-      82
+      83
     ],
     [
       "revisit",
@@ -193,7 +193,7 @@
     ],
     [
       "add",
-      23
+      24
     ]
   ],
   "segment_x_blocker": {
@@ -294,11 +294,11 @@
       "quote": "Duplicate listings for same kurta set confuse me when comparing wishlisted items on Myntra."
     }
   ],
-  "killer_insight_hypothesis": "Across **11913** classified reviews, only **1.0%** (122) explicitly mention wishlist behaviour — yet **63** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2607 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **100** reviews reference external validation before buying saved items.",
+  "killer_insight_hypothesis": "Across **12013** classified reviews, only **1.0%** (123) explicitly mention wishlist behaviour — yet **64** show **silent decision gaps** (users leave to validate on YouTube, Instagram, or via friends without asking Myntra for help). Loud Play Store complaints centre on **Delivery & returns** (2634 mentions); wishlist conversion friction is largely **unvoiced**. Among wishlist-tagged reviews, **Size & fit uncertainty** leads (28 mentions). **100** reviews reference external validation before buying saved items.",
   "key_findings": [
     "Only 1.0% of reviews explicitly mention wishlist — decision failure is mostly silent.",
-    "Top loud blocker: Delivery & returns (2607 mentions)",
-    "Silent signals detected: 63 reviews imply decision gaps without asking for help.",
+    "Top loud blocker: Delivery & returns (2634 mentions)",
+    "Silent signals detected: 64 reviews imply decision gaps without asking for help.",
     "External validation (YouTube/friends/Instagram): 100 mentions.",
     "Among wishlist-tagged reviews, top blocker is Size & fit uncertainty (28 mentions)."
   ]
