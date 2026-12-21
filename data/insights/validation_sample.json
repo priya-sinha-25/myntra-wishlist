@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:29:04.198727+00:00",
+  "generated_at": "2026-12-21T12:19:20.158743+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
