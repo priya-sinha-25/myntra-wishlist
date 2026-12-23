@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:05:30.921839+00:00",
+  "generated_at": "2026-12-23T11:53:46.424584+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
@@ -724,6 +724,26 @@
       }
     },
     {
+      "uid": "f6f4c131db21dbe6",
+      "source": "play_store",
+      "text": "myntra customer support is totally fraud they doesn't provide proper resolution they simply make people fraud please don't use and buy products from myntra totally worst",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "none",
+        "signal_type": "noise",
+        "theme_label": "customer_support_bad_experience",
+        "segment_signal": "passive_saver"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
       "uid": "e9799c54d379ccc7",
       "source": "play_store",
       "text": "worst app i have ever used . Workers are irresponsible 👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎",
@@ -773,26 +793,6 @@
         "signal_type": "noise",
         "theme_label": "smooth_user_experience",
         "segment_signal": "passive_saver"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "1d598e8c826daac9",
-      "source": "play_store",
-      "text": "the customer care service is totally worse they are not gud to solve the problem😒",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "none",
-        "signal_type": "noise",
-        "theme_label": "customer_care_issue",
-        "segment_signal": "heavy_wishlister"
       },
       "human_labels": {
         "wishlist_related": null,
