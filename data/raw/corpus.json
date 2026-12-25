@@ -1,7 +1,1407 @@
 {
-  "updated_at": "2026-12-24T11:47:16.176269+00:00",
-  "count": 12611,
+  "updated_at": "2026-12-25T11:41:40.317053+00:00",
+  "count": 12711,
   "items": [
+    {
+      "uid": "4cdd61367db6094d",
+      "source": "play_store",
+      "text": "i had good experience.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=fcb58159-a0b0-487f-b338-8610338a347e",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "fcb58159-a0b0-487f-b338-8610338a347e",
+        "thumbs_up": 0,
+        "user_name": "satish kumar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964450+00:00"
+    },
+    {
+      "uid": "29ed238964b97201",
+      "source": "play_store",
+      "text": "nice app for product buying",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=2f0be85f-194f-4057-869b-70e816063bd0",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "2f0be85f-194f-4057-869b-70e816063bd0",
+        "thumbs_up": 0,
+        "user_name": "Yash Gupta"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964469+00:00"
+    },
+    {
+      "uid": "0e8924973c5d5aaa",
+      "source": "play_store",
+      "text": "Better deals and heavy discount on products during sale.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=8e78ed98-07b5-406e-ba8a-00b4d751e4df",
+      "rating": 4,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "8e78ed98-07b5-406e-ba8a-00b4d751e4df",
+        "thumbs_up": 0,
+        "user_name": "Govind Maheshwari"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964474+00:00"
+    },
+    {
+      "uid": "7f61074f3a2a427c",
+      "source": "play_store",
+      "text": "myntra is a best platform to buy genuine products,",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=64998fd8-7933-4aa4-8222-917d760bbb99",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "64998fd8-7933-4aa4-8222-917d760bbb99",
+        "thumbs_up": 0,
+        "user_name": "chandramohan rawat (cmrawat)"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964478+00:00"
+    },
+    {
+      "uid": "e8ff7e2abc175d97",
+      "source": "play_store",
+      "text": "the app is not bad. myntra is. they tell it's a branded clothes. but when I receive them, they are non branded clothes. I have returned so many of the clothes just because they are not branded. it looks like they are selected from the streets.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=de77d24e-c1c8-47dc-813c-f32d73327a93",
+      "rating": 2,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "de77d24e-c1c8-47dc-813c-f32d73327a93",
+        "thumbs_up": 0,
+        "user_name": "I M"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964494+00:00"
+    },
+    {
+      "uid": "60e245f600872088",
+      "source": "play_store",
+      "text": "The delivery was so fast and the help center was also useful.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=1a7bedf0-9a0b-4c94-b4c6-bc14ddebc850",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "1a7bedf0-9a0b-4c94-b4c6-bc14ddebc850",
+        "thumbs_up": 0,
+        "user_name": "STRAW HAT LUFFY"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964499+00:00"
+    },
+    {
+      "uid": "0f7355f78a93e9e6",
+      "source": "play_store",
+      "text": "best online shopping plateform. always recommends.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=403b85ff-fa39-40b7-ba1e-45bbdcf85764",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "403b85ff-fa39-40b7-ba1e-45bbdcf85764",
+        "thumbs_up": 0,
+        "user_name": "Shivakti"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964503+00:00"
+    },
+    {
+      "uid": "684e10f0b97e7d8c",
+      "source": "play_store",
+      "text": "excellent service thank you very much",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=4e3c36d7-e3c1-4ae0-ba0f-d09808edc208",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "4e3c36d7-e3c1-4ae0-ba0f-d09808edc208",
+        "thumbs_up": 0,
+        "user_name": "Vijay Kumar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964509+00:00"
+    },
+    {
+      "uid": "ac190ebfd5c095d9",
+      "source": "play_store",
+      "text": "Best product and quality is fine. I'm satisfied with this app. give some discount and offer also thank you",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=3301a065-ed5d-4417-8aa8-ae9b12099005",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "3301a065-ed5d-4417-8aa8-ae9b12099005",
+        "thumbs_up": 0,
+        "user_name": "Asang Kumar Shubhankar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964514+00:00"
+    },
+    {
+      "uid": "561d2b2c37b162a5",
+      "source": "play_store",
+      "text": "I have been a user of the Myntra app since long but i just had a pathetic service from them. I ordered a loreal xtenso care masque from them but the received product is totally fake . it doesn't have the consistency like the real one and also washed off the product from my treated hair. I can call it a totally pathetic product that has been received online from some app. I lost my money on buying this product and it has also wasted my money which I had spent on my hair treatment.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=29d8f025-b6b3-493d-8511-b603268029f7",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "29d8f025-b6b3-493d-8511-b603268029f7",
+        "thumbs_up": 0,
+        "user_name": "Harwinder Kaur"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964530+00:00"
+    },
+    {
+      "uid": "60781d1070749cf7",
+      "source": "play_store",
+      "text": "very best app for buying online",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=0c6eb8d9-b508-4f3d-a33d-2872f7a5d034",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "0c6eb8d9-b508-4f3d-a33d-2872f7a5d034",
+        "thumbs_up": 0,
+        "user_name": "Yusuf Ahsan"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964536+00:00"
+    },
+    {
+      "uid": "2ec8828f7fb782d3",
+      "source": "play_store",
+      "text": "I'm very happy with myntra and products",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=509ecebd-16a2-4bff-94cc-06ef11ba99ce",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "509ecebd-16a2-4bff-94cc-06ef11ba99ce",
+        "thumbs_up": 0,
+        "user_name": "The Artist"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964539+00:00"
+    },
+    {
+      "uid": "cc2dc887e2e94c82",
+      "source": "play_store",
+      "text": "bad experience,my order delayed for 6 days and I don't get it .I cancelled the order ..and riun my entire program tooo...",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=9a01079b-5017-462c-9b5e-5f77e6f4f847",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "9a01079b-5017-462c-9b5e-5f77e6f4f847",
+        "thumbs_up": 0,
+        "user_name": "SPARTAN Z"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964543+00:00"
+    },
+    {
+      "uid": "6b9b08730c2a5398",
+      "source": "play_store",
+      "text": "good products available in myntra",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=e51a53fc-c5a3-4e8f-8c1b-cb77d50f62ad",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "e51a53fc-c5a3-4e8f-8c1b-cb77d50f62ad",
+        "thumbs_up": 0,
+        "user_name": "Vishnu Pujari"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964547+00:00"
+    },
+    {
+      "uid": "e455d673f96b23f7",
+      "source": "play_store",
+      "text": "The quality of their services has dropped to the negatives, not even zero! I bought 2 branded products and both came without any brand label or logo, one of them didn't even have a price tag! The 1 Star I'm giving is only because of the customer service as it is still acceptable.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=39b0740c-5f92-4714-b136-ca6f5e43362b",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "39b0740c-5f92-4714-b136-ca6f5e43362b",
+        "thumbs_up": 0,
+        "user_name": "Subhada Mallick"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964553+00:00"
+    },
+    {
+      "uid": "cb5a0d9e0a1b23a2",
+      "source": "play_store",
+      "text": "very bad experience.. Refund niye khub problem a porte hoy. ami akhon o amr refund pai ni.. jani nah AD O pabo kina",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=138195b9-9017-4ebe-95bc-08e11e73615b",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "138195b9-9017-4ebe-95bc-08e11e73615b",
+        "thumbs_up": 0,
+        "user_name": "Sudipta Dey"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964559+00:00"
+    },
+    {
+      "uid": "2550a1833a0e8e3e",
+      "source": "play_store",
+      "text": "This app wrong product delivered and not Short out problems So I suggest you not buy anything this platform",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=b4e0af68-0c9e-4e9b-aedf-cadb2fa58cfa",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "b4e0af68-0c9e-4e9b-aedf-cadb2fa58cfa",
+        "thumbs_up": 0,
+        "user_name": "Suvit kumar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964563+00:00"
+    },
+    {
+      "uid": "ae92cd1ce6d69bc9",
+      "source": "play_store",
+      "text": "myntra is unable to tackle the increasing frauds, I had ordered almost 6k worth apparels for Christmas that showed delivered on 21st December to my surprise when nothing has been delivered till date. their customer service team says it will investigate it by 28th?? why is my Christmas ruined because I trusted myntra for my Christmas and new year shopping?? no refunds no order delivered?? everyone pls beware of the frauds and let those not ruin your festivities.. better go to shopping malls",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=04e45ade-d829-470e-a87e-bed5af30312d",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "04e45ade-d829-470e-a87e-bed5af30312d",
+        "thumbs_up": 0,
+        "user_name": "abhishek shanker"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964577+00:00"
+    },
+    {
+      "uid": "97765e08af1389f8",
+      "source": "play_store",
+      "text": "Really great app 😀 Please keep giving me coupons!",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=3dc867a5-04eb-4f33-b926-7462ebb7b2be",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "3dc867a5-04eb-4f33-b926-7462ebb7b2be",
+        "thumbs_up": 0,
+        "user_name": "Debanjan Sen"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964586+00:00"
+    },
+    {
+      "uid": "5f19938ea6aea1ca",
+      "source": "play_store",
+      "text": "Total fraud app! First they inflate prices and lure you with fake offers, then send completely wrong/damaged products. When you request a return, they put it on hold, trap you with fake exchange promises, and finally reject it with copy-paste excuses like \"warehouse sent the right item.\" Even after admitting their mistake on email, they refuse refunds. Pathetic service and zero accountability—don't waste your hard-earned money here!",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=65a193fa-0cd6-4d59-8b0d-85f2b9bb618f",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "65a193fa-0cd6-4d59-8b0d-85f2b9bb618f",
+        "thumbs_up": 0,
+        "user_name": "Mahendra Singh Rajput"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964605+00:00"
+    },
+    {
+      "uid": "b0f516aba85fbc9b",
+      "source": "play_store",
+      "text": "great offers and good quality products",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=f70ad37c-428b-4044-a5ba-25cd2bc80994",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "f70ad37c-428b-4044-a5ba-25cd2bc80994",
+        "thumbs_up": 0,
+        "user_name": "Prashant Bhosale"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964611+00:00"
+    },
+    {
+      "uid": "591ac02c5f6c6a9f",
+      "source": "play_store",
+      "text": "This is such a best app especially their delivery service is excellent, how their delivery agent greet, I mean best service ever.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c1365be5-fb93-48d6-a693-518e41803481",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c1365be5-fb93-48d6-a693-518e41803481",
+        "thumbs_up": 0,
+        "user_name": "Akansha Anu"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964615+00:00"
+    },
+    {
+      "uid": "6744b053c52452b7",
+      "source": "play_store",
+      "text": "bestest shopping app i have ever used",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=4b54ef30-bd75-460e-bd1d-651b6d93fdda",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "4b54ef30-bd75-460e-bd1d-651b6d93fdda",
+        "thumbs_up": 0,
+        "user_name": "Raghav Soni"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964620+00:00"
+    },
+    {
+      "uid": "8bd5d6241da9f5bc",
+      "source": "play_store",
+      "text": "❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥❤️‍🔥🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂🫂",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=4cce5e21-1dbd-4d05-9dd9-bc4dac330982",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "4cce5e21-1dbd-4d05-9dd9-bc4dac330982",
+        "thumbs_up": 0,
+        "user_name": "KAUSHAL24 AAA"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964627+00:00"
+    },
+    {
+      "uid": "91199d70c87af59e",
+      "source": "play_store",
+      "text": "excellent quality affordable price",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=5a31f024-36bb-4e89-909c-8556e45c85ee",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "5a31f024-36bb-4e89-909c-8556e45c85ee",
+        "thumbs_up": 0,
+        "user_name": "Sunita Rai"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964631+00:00"
+    },
+    {
+      "uid": "737181068c2b7f9f",
+      "source": "play_store",
+      "text": "kyu mere number pe bar bar parcel aa rahe he.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=56747cd2-a2f7-47f4-8c62-ccacf199c70e",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "56747cd2-a2f7-47f4-8c62-ccacf199c70e",
+        "thumbs_up": 0,
+        "user_name": "Aarti Vaghela"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964635+00:00"
+    },
+    {
+      "uid": "7faa66d663f8359c",
+      "source": "play_store",
+      "text": "nice platform to for shopping real and genuine product",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=60630487-5c7b-493e-bf87-951996bcbfaa",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "60630487-5c7b-493e-bf87-951996bcbfaa",
+        "thumbs_up": 0,
+        "user_name": "Sanjeet Roy"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964640+00:00"
+    },
+    {
+      "uid": "902aeac78329faa6",
+      "source": "play_store",
+      "text": "very nice experience",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=aa4429da-a9bf-4f75-b149-e3adc4fdccc7",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "aa4429da-a9bf-4f75-b149-e3adc4fdccc7",
+        "thumbs_up": 0,
+        "user_name": "Samim Hasan"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964645+00:00"
+    },
+    {
+      "uid": "4f324e1f1bd91c42",
+      "source": "play_store",
+      "text": "i am not getting help for return pickup",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=2a8d8a73-e9b9-4e8d-9158-b6b0ab465fc5",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "2a8d8a73-e9b9-4e8d-9158-b6b0ab465fc5",
+        "thumbs_up": 0,
+        "user_name": "Sourav Dutta"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964649+00:00"
+    },
+    {
+      "uid": "186f6427345d703f",
+      "source": "play_store",
+      "text": "Nice Product good leather",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=e9404922-76a8-4e77-991d-19f1c53f355c",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "e9404922-76a8-4e77-991d-19f1c53f355c",
+        "thumbs_up": 0,
+        "user_name": "utpal kem"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964653+00:00"
+    },
+    {
+      "uid": "bbb488f6a3ab357a",
+      "source": "play_store",
+      "text": "The support bot that myntra have is the mosr pathetic support channel. It keeps on asking if you have any concerns but there is no way to reporr the concerns, the only option is end chat. Either myntra should have a way to reach out to customer service desk or they should close their app and their operations as it is very frustrating experience for customers which clearly myntra is unable to handle",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=1e825998-3c83-4003-97ec-9e8113898519",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "1e825998-3c83-4003-97ec-9e8113898519",
+        "thumbs_up": 0,
+        "user_name": "Shalini Bhand"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964662+00:00"
+    },
+    {
+      "uid": "6dffd8567cc878f7",
+      "source": "play_store",
+      "text": "Get nice at every order..",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=733057f5-a894-4ffe-8a48-b536076cc700",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "733057f5-a894-4ffe-8a48-b536076cc700",
+        "thumbs_up": 0,
+        "user_name": "Saurabh Kumar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964665+00:00"
+    },
+    {
+      "uid": "b7db88b80216c1f4",
+      "source": "play_store",
+      "text": "frustrating app and delivery experience 3rd class customer service",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=e61dacfb-6ec2-4583-8f87-b0d4c305e410",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "e61dacfb-6ec2-4583-8f87-b0d4c305e410",
+        "thumbs_up": 0,
+        "user_name": "Ashish Jaiswar (Aashu)"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964668+00:00"
+    },
+    {
+      "uid": "56fd9a051bf855c5",
+      "source": "play_store",
+      "text": "Excellent app for shopping your final destination",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c4e80e82-2706-4083-8d0f-31ebf53dc7bd",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c4e80e82-2706-4083-8d0f-31ebf53dc7bd",
+        "thumbs_up": 0,
+        "user_name": "Rajan Kumar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964672+00:00"
+    },
+    {
+      "uid": "51ab27f52c8eefc1",
+      "source": "play_store",
+      "text": "Best app for all kind of shopping",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=702be76a-1b08-40f5-aca5-78194a9237b0",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "702be76a-1b08-40f5-aca5-78194a9237b0",
+        "thumbs_up": 0,
+        "user_name": "Priyanka Saha"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964677+00:00"
+    },
+    {
+      "uid": "62231045ff7d67c5",
+      "source": "play_store",
+      "text": "why am I not getting push and win?",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=d9861961-0f49-41a2-bf40-124606a705ff",
+      "rating": 3,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "d9861961-0f49-41a2-bf40-124606a705ff",
+        "thumbs_up": 0,
+        "user_name": "Amina Jahaan"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964682+00:00"
+    },
+    {
+      "uid": "6b4f49c9d8bc1508",
+      "source": "play_store",
+      "text": "very good experience with Myntra",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=57286296-f7e1-4f98-9764-4b5254795d26",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "57286296-f7e1-4f98-9764-4b5254795d26",
+        "thumbs_up": 0,
+        "user_name": "Rita Ramsey"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964689+00:00"
+    },
+    {
+      "uid": "52748ca90463d55a",
+      "source": "play_store",
+      "text": "Great collection of trendy dresses,easy to use this app",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=e567c8e6-4d5e-4242-b306-d94f2acd2157",
+      "rating": 4,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "e567c8e6-4d5e-4242-b306-d94f2acd2157",
+        "thumbs_up": 0,
+        "user_name": "poleboina sowjanya"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964693+00:00"
+    },
+    {
+      "uid": "14042f9783245fcc",
+      "source": "play_store",
+      "text": "Two of my orders which is was waiting for desperately,were turned down by them....why do they even show that it is in stock...i was a big fan of mytra...used to shop only from.it...no other site...but now I m closing it down",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=07adce45-9ce3-46fd-b5b2-1aa73f60931a",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "07adce45-9ce3-46fd-b5b2-1aa73f60931a",
+        "thumbs_up": 0,
+        "user_name": "Preiti shah"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964698+00:00"
+    },
+    {
+      "uid": "62da33001cb7d082",
+      "source": "play_store",
+      "text": "amazing experience ⭐⭐⭐⭐⭐",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=83e707cc-e63e-40e2-8912-7d7be5f3faab",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "83e707cc-e63e-40e2-8912-7d7be5f3faab",
+        "thumbs_up": 0,
+        "user_name": "Shavi Sharma"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964702+00:00"
+    },
+    {
+      "uid": "4bf64529051d6b19",
+      "source": "play_store",
+      "text": "best aap and good experience and good quality",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=5c1f2f5a-d60c-497f-bab5-1c7272851115",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "5c1f2f5a-d60c-497f-bab5-1c7272851115",
+        "thumbs_up": 0,
+        "user_name": "Arbiyan khan"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964705+00:00"
+    },
+    {
+      "uid": "f66e68b3ce7f8a7f",
+      "source": "play_store",
+      "text": "best of all other online shopping apps",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=03c47ca5-7e76-4b80-bbf6-b669152a0027",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "03c47ca5-7e76-4b80-bbf6-b669152a0027",
+        "thumbs_up": 0,
+        "user_name": "Yashwanth Regulagadda"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964709+00:00"
+    },
+    {
+      "uid": "1caf9a733e55b1e2",
+      "source": "play_store",
+      "text": "best app for orignal product shopping",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=8ed6cd79-4c2a-45ff-b674-f9aa411e751b",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "8ed6cd79-4c2a-45ff-b674-f9aa411e751b",
+        "thumbs_up": 0,
+        "user_name": "Junaid Alam"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964715+00:00"
+    },
+    {
+      "uid": "571d82dba1fcc2ba",
+      "source": "play_store",
+      "text": "Pathetic customer service! Ordered 7 T-shirts for boys but received just 1 completely different T-shirt meant for a girl, which I never ordered. Despite sharing photos and packaging proof, Myntra closed the investigation claiming correct delivery. Nobody bothered to verify the evidence or contact me. 10 days of follow-ups, zero resolution! Customers pay in advance but are left helpless. Lost all trust in Myntra. Shameful experience!",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c217f315-6d35-4854-9025-1ec857937cae",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c217f315-6d35-4854-9025-1ec857937cae",
+        "thumbs_up": 0,
+        "user_name": "Mamta Malhan"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964722+00:00"
+    },
+    {
+      "uid": "3732ae743cd55e21",
+      "source": "play_store",
+      "text": "nice but late delivery",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=6f67907e-e41e-4467-96c9-178cddb94b87",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "6f67907e-e41e-4467-96c9-178cddb94b87",
+        "thumbs_up": 0,
+        "user_name": "Anjali Vishwakarma"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964727+00:00"
+    },
+    {
+      "uid": "542abca96a1e206e",
+      "source": "play_store",
+      "text": "the one of the best online shopping platform",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=66727505-0f86-4e2f-b4d7-d2cbe53444b2",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "66727505-0f86-4e2f-b4d7-d2cbe53444b2",
+        "thumbs_up": 0,
+        "user_name": "Chetan Vhankade"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964731+00:00"
+    },
+    {
+      "uid": "7842ae5c9dca8585",
+      "source": "play_store",
+      "text": "super shopping platform for beauty products",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c9bf0752-5ff5-4898-9b71-8a1a8629f471",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c9bf0752-5ff5-4898-9b71-8a1a8629f471",
+        "thumbs_up": 0,
+        "user_name": "Noorjahan beagam"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964735+00:00"
+    },
+    {
+      "uid": "79e8aabb8bf4fe75",
+      "source": "play_store",
+      "text": "Pathetic experience. Placed an order for a Sonata watch on Dec 10 (expected delivery Dec 18). After endless delays and repeated complaints, customer support gave me a Dec 23 deadline to resolve the issue. Today is Dec 24, and nothing has been done no watch, no real update. Fake promises and terrible after-sales support.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c5cf5707-692d-432c-8a7b-3b079eaae14b",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c5cf5707-692d-432c-8a7b-3b079eaae14b",
+        "thumbs_up": 0,
+        "user_name": "Kanishka Parihar"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964740+00:00"
+    },
+    {
+      "uid": "f8ef4a571c9e59b2",
+      "source": "play_store",
+      "text": "original product delivery 🚚",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=d55bba5e-94d8-493c-81e4-6fd0fcfe804e",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "d55bba5e-94d8-493c-81e4-6fd0fcfe804e",
+        "thumbs_up": 0,
+        "user_name": "Aftab Khan"
+      },
+      "scraped_at": "2026-12-25T11:41:39.964747+00:00"
+    },
+    {
+      "uid": "3faada9f59b7913f",
+      "source": "play_store",
+      "text": "best app for buying and the quality is better than all other .",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c57f1ea2-e7db-4152-ba3a-11a8dbe9b262",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c57f1ea2-e7db-4152-ba3a-11a8dbe9b262",
+        "thumbs_up": 0,
+        "user_name": "Pronoy Neopane"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230141+00:00"
+    },
+    {
+      "uid": "a1bd6a8ff1ed3c07",
+      "source": "play_store",
+      "text": "GOAT shopping platform 🫡",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=72b0c723-005c-4468-b1e4-8206b5948490",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "72b0c723-005c-4468-b1e4-8206b5948490",
+        "thumbs_up": 0,
+        "user_name": "syed saud"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230156+00:00"
+    },
+    {
+      "uid": "4eddd7fb2e186c2d",
+      "source": "play_store",
+      "text": "myntra is moderchood . they dont give refund. they have taken the item return but didn't released the refund amount. myntra is huge huge moderchood",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=8dc0e178-e42a-4e06-994b-1b049fbf1371",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "8dc0e178-e42a-4e06-994b-1b049fbf1371",
+        "thumbs_up": 0,
+        "user_name": "safiul islam"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230163+00:00"
+    },
+    {
+      "uid": "f538a237cd61acef",
+      "source": "play_store",
+      "text": "fabulous Experience 😉",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=6e38883c-5d77-4dd1-8ac6-3e20f19c82fd",
+      "rating": 4,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "6e38883c-5d77-4dd1-8ac6-3e20f19c82fd",
+        "thumbs_up": 0,
+        "user_name": "Farhan Ansari"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230168+00:00"
+    },
+    {
+      "uid": "846183fc31103bdd",
+      "source": "play_store",
+      "text": "Worst experience with Myntra. Paid ~₹2,000 for products I never received and still waiting for my refund after 2–3 months. Zero response on chat or email. Terrible customer service—please refund my money immediately!",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=3d31af55-9821-4716-bb22-ac7bd4222532",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "3d31af55-9821-4716-bb22-ac7bd4222532",
+        "thumbs_up": 0,
+        "user_name": "Sonia Arya"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230180+00:00"
+    },
+    {
+      "uid": "6c3e9cea67a73e33",
+      "source": "play_store",
+      "text": "I have Purchased HRX shoes a few days back. found it damaged as soon as I opened the box. Immediately put for return/exchange. No pick-up scheduled or no response at all. Please xxckup your customer care (who the hell cares) department. Very disappointed.... my whole family have blocked myntra. 🙏🙏😡😡",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=7afba0fd-0abf-4f97-a329-077a848e7ba6",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "7afba0fd-0abf-4f97-a329-077a848e7ba6",
+        "thumbs_up": 0,
+        "user_name": "Rahul Bhagwat"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230191+00:00"
+    },
+    {
+      "uid": "45a271e3a7701e3f",
+      "source": "play_store",
+      "text": "4 order in row didn't deliver on time....still waiting worst experience with myntra.... they even don't find the problem until we reach the customer support.... and they also dont give any resolution.... what's the point of online shopping if they cant deliver on time .... customer support only give dates to wait... ruin the vibe of online shopping .... I am done with myntra",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=deab74f7-7cdf-4339-8e0a-61fade79200a",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "deab74f7-7cdf-4339-8e0a-61fade79200a",
+        "thumbs_up": 0,
+        "user_name": "Jehnifer Ali khan"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230199+00:00"
+    },
+    {
+      "uid": "20d1f6a16272bab4",
+      "source": "play_store",
+      "text": "Pathetic experience. it's so difficult to get support from Myntra. whoever has configured the bot has not even covered actual world scenarios. Had gone for exchange and delivery person rejected saying in myntra pic its showing as light pink and here flowers on tshirt is in dark pink. Hence quality issue. And after that am stuck as no way to reach customer care or delivery person. The clothes picture are so different from actual product and customer has to bear the burnt.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=18cd7eda-2565-4a88-938e-577b644e4d70",
+      "rating": 2,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "18cd7eda-2565-4a88-938e-577b644e4d70",
+        "thumbs_up": 0,
+        "user_name": "shalinee suman"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230207+00:00"
+    },
+    {
+      "uid": "6b40fcb8642188e6",
+      "source": "play_store",
+      "text": "One of the best Fashion Shopping Platform",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=53ef6fa2-b427-471f-a631-71d9cd68bc6f",
+      "rating": 4,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "53ef6fa2-b427-471f-a631-71d9cd68bc6f",
+        "thumbs_up": 0,
+        "user_name": "Sukhvinder Singh Devgan"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230213+00:00"
+    },
+    {
+      "uid": "5d76284169cf30bf",
+      "source": "play_store",
+      "text": "Often, there are delays in delivery. Even after lodging a complaint, there is no response.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=db35e86f-bbd8-452e-8408-183fc7318672",
+      "rating": 2,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "db35e86f-bbd8-452e-8408-183fc7318672",
+        "thumbs_up": 0,
+        "user_name": "Pritam Goswami"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230217+00:00"
+    },
+    {
+      "uid": "8a846dcf0fcf4cb8",
+      "source": "play_store",
+      "text": "myntra bahut kharab hai is par me pach bar product mangwaya par ek bar bhi mere ko deliver nahi kiya gya bahut ghatiha hai me to ye soch k puchta rha hu Q myntra ko Download Kiya hai",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=160034f6-5d9f-42c0-a0f0-cd1a10c18fb2",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "160034f6-5d9f-42c0-a0f0-cd1a10c18fb2",
+        "thumbs_up": 0,
+        "user_name": "Abhishek Babu"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230225+00:00"
+    },
+    {
+      "uid": "e17de867e4e23117",
+      "source": "play_store",
+      "text": "I am obsessed because all products and cloth are in genuine quality 😀",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=1f548bfa-bfa4-4557-839a-4fef49fa6b0a",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "1f548bfa-bfa4-4557-839a-4fef49fa6b0a",
+        "thumbs_up": 0,
+        "user_name": "Koshalya Kumari"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230232+00:00"
+    },
+    {
+      "uid": "729add88c7e7d727",
+      "source": "play_store",
+      "text": "scam app, doesn't scroll.M fast is another trap.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c78aac62-16cc-4518-a4db-1c2586c9840a",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c78aac62-16cc-4518-a4db-1c2586c9840a",
+        "thumbs_up": 0,
+        "user_name": "toraleem myself"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230235+00:00"
+    },
+    {
+      "uid": "60472d2564e37683",
+      "source": "play_store",
+      "text": "good for shopping and quality is good",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=9f177ba1-969f-4caf-9941-1d604f7623c0",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "9f177ba1-969f-4caf-9941-1d604f7623c0",
+        "thumbs_up": 0,
+        "user_name": "Mukkala Sahasra NANDHINI"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230239+00:00"
+    },
+    {
+      "uid": "a2f8d2be145dbb5e",
+      "source": "play_store",
+      "text": "nice 🙂 i like this product",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=8e83f8f9-d707-4452-934c-94fb5702bc8a",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "8e83f8f9-d707-4452-934c-94fb5702bc8a",
+        "thumbs_up": 0,
+        "user_name": "Bannu swtynani"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230244+00:00"
+    },
+    {
+      "uid": "fcc45f86849ed528",
+      "source": "play_store",
+      "text": "Myntra is good app to use for online shopping. they provide daily spin cash to use online shopping",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=ba44544f-5e28-4279-bc9d-f29522275aec",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "ba44544f-5e28-4279-bc9d-f29522275aec",
+        "thumbs_up": 0,
+        "user_name": "Dilli Babu"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230248+00:00"
+    },
+    {
+      "uid": "50f34417b637e898",
+      "source": "play_store",
+      "text": "worst customer care service ..I'm trying to reach customer care number I have requested for call back also .from 19 days i haven't received any calls",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=8b35c4e1-1608-4801-8440-8f249c5348e7",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "8b35c4e1-1608-4801-8440-8f249c5348e7",
+        "thumbs_up": 0,
+        "user_name": "Sakuntala Hembram"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230253+00:00"
+    },
+    {
+      "uid": "239038a3ac801ad4",
+      "source": "play_store",
+      "text": "Its been a week my order is not delivered poor delivery management i have shopped for festival they are not able to delivery in time. It is quite disappointing. The delivery agents also doesn't lift my calls at all. I have ordered 7 items till now I got only one item. Im disappointed with this app wasting my time and doesn't even delivery my orders on time",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=2e872369-149c-419e-b923-d4bde916dc77",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "2e872369-149c-419e-b923-d4bde916dc77",
+        "thumbs_up": 0,
+        "user_name": "sunny dasari"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230259+00:00"
+    },
+    {
+      "uid": "069abe8b4b8320a8",
+      "source": "play_store",
+      "text": "The most useless app.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=ebfc2823-0381-4a69-a3dd-1137ef970776",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "ebfc2823-0381-4a69-a3dd-1137ef970776",
+        "thumbs_up": 0,
+        "user_name": "Partha Mitra"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230266+00:00"
+    },
+    {
+      "uid": "3bb2022293277082",
+      "source": "play_store",
+      "text": "Loved Everything About Myntra ✨",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=1f4010ee-7f15-40bd-ab2c-ac44bbc6ee03",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "1f4010ee-7f15-40bd-ab2c-ac44bbc6ee03",
+        "thumbs_up": 0,
+        "user_name": "Nikita Kashyap"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230272+00:00"
+    },
+    {
+      "uid": "86c18a56f854b41b",
+      "source": "play_store",
+      "text": "worst experience, product quality like footpath seller, late delivery, late return pickup, late refund, no customer service..not recommended",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=ad46c8c9-f09d-47e4-81ab-8ea9fd94e115",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "ad46c8c9-f09d-47e4-81ab-8ea9fd94e115",
+        "thumbs_up": 0,
+        "user_name": "Ashish Shrivastava"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230276+00:00"
+    },
+    {
+      "uid": "616b5ce367b03086",
+      "source": "play_store",
+      "text": "Help is not opening at all, delivery agent number is not reachable too whats happening with myntra !!",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=59dabdd8-1211-4c28-9f3a-c0ccc436deb6",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "59dabdd8-1211-4c28-9f3a-c0ccc436deb6",
+        "thumbs_up": 0,
+        "user_name": "torto Chan"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230280+00:00"
+    },
+    {
+      "uid": "390eb0e38942ae53",
+      "source": "play_store",
+      "text": "worst experience- customer care is a joke have been trying return a wrong product for 20 days, all they give me is 24 hours, my only option is to keep the wrong product :( ! I call everyday! No body helps",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=4d5c788f-3bcf-4bee-9818-b153c361b49c",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "4d5c788f-3bcf-4bee-9818-b153c361b49c",
+        "thumbs_up": 0,
+        "user_name": "Priyanka Nair"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230285+00:00"
+    },
+    {
+      "uid": "a8f1444899690fcd",
+      "source": "play_store",
+      "text": "Continuously failing for delivery and proper customer response is also available.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=4216a18c-ed73-423b-b26e-89225b8fc455",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "4216a18c-ed73-423b-b26e-89225b8fc455",
+        "thumbs_up": 0,
+        "user_name": "Sulekha Kumari"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230289+00:00"
+    },
+    {
+      "uid": "7b930bcba2d21f04",
+      "source": "play_store",
+      "text": "good collection for fashion girls.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=d2b2f97a-2139-4898-a06e-6cdd96652e75",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "d2b2f97a-2139-4898-a06e-6cdd96652e75",
+        "thumbs_up": 0,
+        "user_name": "Sonali Dave"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230293+00:00"
+    },
+    {
+      "uid": "2a0743249bd057a3",
+      "source": "play_store",
+      "text": "best app for shopping fashion products",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=58515dfa-4dc5-45ba-a773-04a65ee31a9e",
+      "rating": 4,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "58515dfa-4dc5-45ba-a773-04a65ee31a9e",
+        "thumbs_up": 0,
+        "user_name": "Yug Patel"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230297+00:00"
+    },
+    {
+      "uid": "6ebcdb0b8b0bfbfb",
+      "source": "play_store",
+      "text": "it doesn't deliver in many places",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=d7ae893a-002a-4b3b-b27e-ba64dd588dd9",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "d7ae893a-002a-4b3b-b27e-ba64dd588dd9",
+        "thumbs_up": 0,
+        "user_name": "winnie Aravindan"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230303+00:00"
+    },
+    {
+      "uid": "eb521ac2995a5fb5",
+      "source": "play_store",
+      "text": "There is a lot of problem with delivery at Mitra Up, the delivery scam is very common and it does not arrive on the date given.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=2fdf46ae-a2b0-41a5-8639-38a81c1d9ab8",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "2fdf46ae-a2b0-41a5-8639-38a81c1d9ab8",
+        "thumbs_up": 0,
+        "user_name": "HB technical i"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230307+00:00"
+    },
+    {
+      "uid": "b428e9a8bc5910e2",
+      "source": "play_store",
+      "text": "very bad experience and never delivered a single order",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c4790100-7970-4346-8716-71b4aba9520a",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c4790100-7970-4346-8716-71b4aba9520a",
+        "thumbs_up": 0,
+        "user_name": "Anup"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230311+00:00"
+    },
+    {
+      "uid": "eb2f0a07b371fef0",
+      "source": "play_store",
+      "text": "worst customer service it's been 7days since I placed for a return and I haven't received any update on it. tried contacting but not helpful",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=6e64d097-72bc-4aa5-894c-aebc3bfecc3f",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "6e64d097-72bc-4aa5-894c-aebc3bfecc3f",
+        "thumbs_up": 0,
+        "user_name": "Osman Khan"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230318+00:00"
+    },
+    {
+      "uid": "50f7fc4f32a76339",
+      "source": "play_store",
+      "text": "good quality product",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=0a859a67-eb88-4b7f-8f84-94e1b4416d99",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "0a859a67-eb88-4b7f-8f84-94e1b4416d99",
+        "thumbs_up": 0,
+        "user_name": "rongali jayanthi"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230323+00:00"
+    },
+    {
+      "uid": "d6e5b88fe077e703",
+      "source": "play_store",
+      "text": "good quality products..",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=cb323ded-0d9f-4624-92eb-f0e5e6d2aec1",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "cb323ded-0d9f-4624-92eb-f0e5e6d2aec1",
+        "thumbs_up": 0,
+        "user_name": "Taru Chaubey"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230327+00:00"
+    },
+    {
+      "uid": "e832accd9455cba4",
+      "source": "play_store",
+      "text": "To be i always loved myntra but this time it frustatted me like anything i ordered one dress it has to deliver on 21 st still not received no cusotmer support call some called 30times nealry worst experience with myntra once i got my parcel im going to uninstall this . other apps far better atleast i can talk to customer whrn ill get my parcel. thank you . wanted to give zero ratings but dont have option for this",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=2eddf020-64f3-4f04-b1be-1131a86bd5f2",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "2eddf020-64f3-4f04-b1be-1131a86bd5f2",
+        "thumbs_up": 0,
+        "user_name": "Janagari Anuradha"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230334+00:00"
+    },
+    {
+      "uid": "eacc43e98da9b35e",
+      "source": "play_store",
+      "text": "Myntra now is a scam. I ordered it from Myntra, it showed delivery tomorrow morning by 9am, which is today. Now the delivery is showing as 26th 3 days from now. What kind of rubbish scam is this??",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=6c591d1f-09ab-4a39-9f4b-bb879c3b89f6",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "6c591d1f-09ab-4a39-9f4b-bb879c3b89f6",
+        "thumbs_up": 0,
+        "user_name": "Nikita Daga"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230342+00:00"
+    },
+    {
+      "uid": "0a39d890a255ff2b",
+      "source": "play_store",
+      "text": "good quality....best m se best aap hai ..bahut badiya delivery hai.. product bhi achaa delivery hota hai..",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=a7db15a2-ceab-4bbd-8231-8ebc1ea2d3ac",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "a7db15a2-ceab-4bbd-8231-8ebc1ea2d3ac",
+        "thumbs_up": 0,
+        "user_name": "Cheharsinh Rajput"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230346+00:00"
+    },
+    {
+      "uid": "368aef3ee324b54e",
+      "source": "play_store",
+      "text": "This app is very nice for shopping 🛍️ The most appropriate app is Myntra",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=6e951c4e-e76a-4df2-9baa-7e85d0a2935c",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "6e951c4e-e76a-4df2-9baa-7e85d0a2935c",
+        "thumbs_up": 0,
+        "user_name": "Gaurav Anand"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230351+00:00"
+    },
+    {
+      "uid": "b67d6a25457f4cee",
+      "source": "play_store",
+      "text": "they increased the price of product, just as i selected it again and added to bag.",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=2e3d9eab-578d-476c-a6d6-3f18605566f8",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "2e3d9eab-578d-476c-a6d6-3f18605566f8",
+        "thumbs_up": 0,
+        "user_name": "Abhinav Bhatnagar"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230357+00:00"
+    },
+    {
+      "uid": "18f48447b30b9f87",
+      "source": "play_store",
+      "text": "best Products on the Myntra and budgetly products with OG Rate 👍🏻👍🏻",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=64755fba-f6b0-4408-854f-54bfa6bfdd44",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "64755fba-f6b0-4408-854f-54bfa6bfdd44",
+        "thumbs_up": 0,
+        "user_name": "Akshay"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230362+00:00"
+    },
+    {
+      "uid": "bb5dd107d8ba0428",
+      "source": "play_store",
+      "text": "super aap best product all",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=bc438413-4961-4279-ae03-411393941b5a",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "bc438413-4961-4279-ae03-411393941b5a",
+        "thumbs_up": 0,
+        "user_name": "Naveen Jangir"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230368+00:00"
+    },
+    {
+      "uid": "ab672bd6275f8d53",
+      "source": "play_store",
+      "text": "INVOICE DOWNLOAD NHII HOTA HAI AFTER DELIVERY. Maine Myntra se 8 December ko oneplus ka product order kiye, wo 9 December ko delivery huhaa, Uske badh maine main multiple complaint karne ke badh aaj tak invoice download Nhii kar paya hunn. mujhe bahut mental harrasment kiya jata hai myntra customer support ke trh ki 24 hours ka or wait kijiye. Eske regarding ab Consumer Commission me complaint karne ja raha hun. ab Oha se hi kuch help ki umid hai..",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=a92f96dd-d897-4694-889c-8036ee98496f",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "a92f96dd-d897-4694-889c-8036ee98496f",
+        "thumbs_up": 0,
+        "user_name": "Munna Kumar"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230380+00:00"
+    },
+    {
+      "uid": "08c1b69875d51429",
+      "source": "play_store",
+      "text": "worst app. it's happening again and again. they don't just do the return. it's been over 10 days and they are not taking return. although the app says it will be picked up today. worst customer experience. you people should be ashamed of yourself. you are not going to survive long with this attitude",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=ffd1454b-5893-45ee-b33b-c26424fc22dd",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "ffd1454b-5893-45ee-b33b-c26424fc22dd",
+        "thumbs_up": 1,
+        "user_name": "AMLAN SAHOO"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230386+00:00"
+    },
+    {
+      "uid": "81477f3ab6be3dee",
+      "source": "play_store",
+      "text": "good product tq myntra",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=39e5a384-0974-4bfc-9f71-8bdee74591fb",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "39e5a384-0974-4bfc-9f71-8bdee74591fb",
+        "thumbs_up": 0,
+        "user_name": "Rituraj Patidar"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230393+00:00"
+    },
+    {
+      "uid": "0d141cf86d23b400",
+      "source": "play_store",
+      "text": "Myntra dont sale fake items.... they always supply good quality products no app can match myntra they very well know how to do business Kudos 👏🏻 👏🏻",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=aff225b2-4382-4acf-a582-63140876c747",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "aff225b2-4382-4acf-a582-63140876c747",
+        "thumbs_up": 0,
+        "user_name": "mahesh gajwani"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230399+00:00"
+    },
+    {
+      "uid": "69a8e0221339abf2",
+      "source": "play_store",
+      "text": "very nice app , whether to order , makeup foot wear or clothes, delivery is always before the due date , which is a plus point . Really loved it .",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=472d2847-6443-4cc9-9a0e-1afda5507608",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "472d2847-6443-4cc9-9a0e-1afda5507608",
+        "thumbs_up": 0,
+        "user_name": "Ramneet Sandhu"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230403+00:00"
+    },
+    {
+      "uid": "90a2dd458ad5a8ab",
+      "source": "play_store",
+      "text": "easy to use daily offer",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=cb2508a7-ceec-4e32-b512-3be2b18f5a91",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "cb2508a7-ceec-4e32-b512-3be2b18f5a91",
+        "thumbs_up": 0,
+        "user_name": "Kemles Kumri"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230407+00:00"
+    },
+    {
+      "uid": "7cdef6abe8e18cb5",
+      "source": "play_store",
+      "text": "horrible experience,they didn't deliver the product and marked it as delivered and asking proofs to upload ,idiots",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=3cc02a7a-4568-424f-b060-df23e08deb2e",
+      "rating": 1,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "3cc02a7a-4568-424f-b060-df23e08deb2e",
+        "thumbs_up": 0,
+        "user_name": "Shilpa Gagneja"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230411+00:00"
+    },
+    {
+      "uid": "74ac7a75574ef7a8",
+      "source": "play_store",
+      "text": "size 12 not available",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=c5e9a33e-edaf-4f72-905a-26923e5c2103",
+      "rating": 2,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "c5e9a33e-edaf-4f72-905a-26923e5c2103",
+        "thumbs_up": 0,
+        "user_name": "HARSH TANTIA"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230414+00:00"
+    },
+    {
+      "uid": "0a7c1214487a726d",
+      "source": "play_store",
+      "text": "it was very good expressions",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=e9abce8e-f565-4b07-99aa-cbc66a18c6d6",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "e9abce8e-f565-4b07-99aa-cbc66a18c6d6",
+        "thumbs_up": 0,
+        "user_name": "Mitro Singh"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230417+00:00"
+    },
+    {
+      "uid": "cba10fa4af1c093c",
+      "source": "play_store",
+      "text": "very nice shopping 🛒 app thank uhhhh 😊 myntra very good 😊 shopping appp",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=60833f36-a5ac-4d18-af4c-458b0cbb46f5",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "60833f36-a5ac-4d18-af4c-458b0cbb46f5",
+        "thumbs_up": 0,
+        "user_name": "Payal Gurjar"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230424+00:00"
+    },
+    {
+      "uid": "a7fc5f79450d05fa",
+      "source": "play_store",
+      "text": "Experience can be improvised",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=ffc9b5b0-02d0-4244-87b4-43f233697470",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "ffc9b5b0-02d0-4244-87b4-43f233697470",
+        "thumbs_up": 0,
+        "user_name": "Nitin Bhushan K N"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230433+00:00"
+    },
+    {
+      "uid": "29f9dd5f6fdc1b9d",
+      "source": "play_store",
+      "text": "acha app h , but ek dikkt h cash on delivery sale m bnd kr dete h",
+      "url": "https://play.google.com/store/apps/details?id=com.myntra.android&reviewId=9f03fbe0-090f-44a7-bf52-5380300eb5b2",
+      "rating": 5,
+      "date": "2026-12-24",
+      "metadata": {
+        "review_id": "9f03fbe0-090f-44a7-bf52-5380300eb5b2",
+        "thumbs_up": 0,
+        "user_name": "Ishita Yadav"
+      },
+      "scraped_at": "2026-12-25T11:41:40.230437+00:00"
+    },
     {
       "uid": "9f539eaf0815d929",
       "source": "play_store",
