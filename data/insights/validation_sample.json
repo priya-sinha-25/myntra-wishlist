@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:06:20.178691+00:00",
+  "generated_at": "2026-12-30T12:16:53.355823+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
@@ -744,6 +744,26 @@
       }
     },
     {
+      "uid": "881d88ed134145df",
+      "source": "play_store",
+      "text": "very nice shoping app",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "none",
+        "signal_type": "noise",
+        "theme_label": "positive_app_feedback",
+        "segment_signal": "passive_saver"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
       "uid": "e9799c54d379ccc7",
       "source": "play_store",
       "text": "worst app i have ever used . Workers are irresponsible 👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎👎",
@@ -773,26 +793,6 @@
         "signal_type": "real",
         "theme_label": "budget_friendly",
         "segment_signal": "deal_hunter"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "6a6227f60d898e4f",
-      "source": "play_store",
-      "text": "App has been very smooth and user friendly.",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "none",
-        "signal_type": "noise",
-        "theme_label": "smooth_user_experience",
-        "segment_signal": "passive_saver"
       },
       "human_labels": {
         "wishlist_related": null,
