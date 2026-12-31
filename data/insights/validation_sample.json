@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:16:53.355823+00:00",
+  "generated_at": "2026-12-31T12:45:45.190855+00:00",
   "sample_size": 40,
   "instructions": "Fill human_labels fields, set agreement=true/false, then run validate.py --score",
   "items": [
@@ -704,6 +704,26 @@
       }
     },
     {
+      "uid": "906b2e7a1a068bb5",
+      "source": "play_store",
+      "text": "very bad, and the Will not deliver on time",
+      "ai_labels": {
+        "wishlist_related": false,
+        "blocker_type": "delivery_returns",
+        "signal_type": "real",
+        "theme_label": "delivery_delay",
+        "segment_signal": "heavy_wishlister"
+      },
+      "human_labels": {
+        "wishlist_related": null,
+        "blocker_type": null,
+        "signal_type": null,
+        "theme_label": null,
+        "segment_signal": null,
+        "agreement": null
+      }
+    },
+    {
       "uid": "a0625e2ccc872c0b",
       "source": "play_store",
       "text": "very good service and decent products",
@@ -773,26 +793,6 @@
         "signal_type": "noise",
         "theme_label": "app_ux",
         "segment_signal": "passive_saver"
-      },
-      "human_labels": {
-        "wishlist_related": null,
-        "blocker_type": null,
-        "signal_type": null,
-        "theme_label": null,
-        "segment_signal": null,
-        "agreement": null
-      }
-    },
-    {
-      "uid": "f55ac403415cef22",
-      "source": "play_store",
-      "text": "good app acchi chijen kam budget mein mil jaati Hain isliye aap Myntra visit Karen",
-      "ai_labels": {
-        "wishlist_related": false,
-        "blocker_type": "none",
-        "signal_type": "real",
-        "theme_label": "budget_friendly",
-        "segment_signal": "deal_hunter"
       },
       "human_labels": {
         "wishlist_related": null,
